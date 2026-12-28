@@ -20,3 +20,4 @@ body{background:var(--ink);overflow:hidden;height:100vh;user-select:none}
 #keys h2{font:700 28px 'Barlow Condensed';color:var(--sea);margin-bottom:14px}#keys dl{display:grid;grid-template-columns:auto auto;gap:9px 20px;font-size:21px;align-items:center}#keys dt{white-space:nowrap}
 kbd{display:inline-block;min-width:32px;text-align:center;font:600 18px 'Barlow Condensed';background:var(--paper);color:var(--ink);padding:3px 9px 4px;margin-right:4px;border-radius:5px;box-shadow:0 3px 0 #a99b7b}
 @media(max-width:860px){#menu{grid-template-columns:minmax(0,1fr);align-content:center;justify-items:center;gap:26px;padding:20px;background:rgb(11 13 24/.72)}#play{justify-self:center;font-size:44px}#keys dl{font-size:17px;gap:6px 14px}kbd{font-size:15px;padding:2px 7px;min-width:26px}#keys h2{font-size:21px;margin-bottom:8px}}
+@media (max-height:700px){#phone{transform-origin:100% 100%;zoom:.72}}
