@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Play</title>
+<meta name="claude:search" content="A playable top-down crime game in 2D pixel art, seen straight from above. Walk, drive, steal cars and boats, take jobs from ringing phones and escape the police on a small beach island. Retro open-world action game played with keyboard and mouse.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/src/style.css"></head>
+<body>
+<canvas id="view"></canvas><canvas id="over"></canvas>
+<div id="hud" hidden>
+  <div id="gun"><canvas id="gunpic" width="184" height="92"></canvas><span id="ammo"></span></div>
+  <div id="top"><canvas id="heat" width="360" height="56"></canvas><div id="cash">$0</div><div id="dark"></div></div>
+  <canvas id="mini" width="440" height="320"></canvas><div id="life"><i></i></div>
+  <div id="say"></div><div id="tip"></div>
+  <div id="phone"><div id="screen"><div id="pbar"><span id="ptime">23:40</span><span>Messages</span></div><div id="chat"></div><div id="reply" hidden>Y&nbsp; Accept</div><div id="views"></div></div></div>
+</div>
+<div id="big" hidden></div>
+<main id="menu">
+  <button id="play">Play</button>
+  <section id="keys"><h2>Controls</h2>
+    <dl>
+      <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Walk, drive, steer boats</dd>
+      <dt>Mouse</dt><dd>Aim, click to hit or shoot</dd>
+      <dt><kbd>Tab</kbd></dt><dd>Hold for the weapon wheel</dd>
+      <dt><kbd>E</kbd></dt><dd>Take or leave a car or boat, use things</dd>
+      <dt><kbd>T</kbd> <kbd>Y</kbd></dt><dd>Open your phone, accept a job</dd>
+      <dt><kbd>M</kbd></dt><dd>Map</dd>
+      <dt><kbd>L</kbd></dt><dd>Headlights on or off</dd>
+      <dt><kbd>Shift</kbd></dt><dd>Sprint</dd>
+      <dt><kbd>Space</kbd></dt><dd>Handbrake, or dive roll on foot</dd>
+      <dt><kbd>H</kbd></dt><dd>Horn</dd>
+      <dt><kbd>N</kbd></dt><dd>Sound on or off</dd>
+      <dt><kbd>P</kbd></dt><dd>Pause</dd>
+    </dl>
+  </section>
+</main>
+<script type="module" src="/src/game.js"></script>
+</body></html>

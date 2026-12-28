@@ -1,0 +1,22 @@
+@import '@fontsource/silkscreen/700.css'; @import '@fontsource/barlow-condensed/500.css'; @import '@fontsource/barlow-condensed/600.css'; @import '@fontsource/barlow-condensed/700.css';
+:root{--ink:#0b0d18;--paper:#f3ead2;--hot:#ff5d4a;--sun:#ffc23d;--sea:#35c4c0;font-family:'Barlow Condensed',sans-serif;font-weight:500;color:var(--paper)}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+body{background:var(--ink);overflow:hidden;height:100vh;user-select:none}
+#view,#over{position:fixed;inset:0;width:100vw;height:100vh;display:block}#over{cursor:crosshair}
+#hud{position:fixed;inset:0;pointer-events:none;text-shadow:0 1px 3px #000a}
+#top{position:absolute;top:20px;right:24px;text-align:right}#heat{width:180px;height:28px;margin-left:auto;display:block}#cash{font:700 34px 'Barlow Condensed';color:var(--sun);margin-top:4px}#dark{font-weight:600;font-size:19px;color:var(--sea);height:24px}
+#gun{position:absolute;top:18px;left:22px;display:flex;align-items:center;gap:12px;font:700 32px 'Barlow Condensed'}#gunpic{width:92px;height:46px}
+#life{position:absolute;left:24px;bottom:22px;width:220px;height:8px;background:#0b0d18b0;border-radius:4px;overflow:hidden}#life i{display:block;height:100%;background:var(--hot)}
+#mini{position:absolute;left:24px;bottom:38px;width:220px;height:160px;border-radius:10px;border:2px solid #0b0d18}
+#say{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);max-width:560px;text-align:center;font-size:25px;font-weight:600;line-height:1.2}#tip{position:absolute;left:50%;top:20%;transform:translateX(-50%);font-size:25px;font-weight:600;color:var(--sun);white-space:nowrap}
+#phone{position:absolute;right:26px;bottom:-470px;width:252px;height:440px;background:#05060c;border-radius:34px;padding:10px;box-shadow:0 0 0 2px #3a4260,0 18px 50px #000b;transition:bottom .35s cubic-bezier(.2,.9,.3,1);text-shadow:none}#phone.up{bottom:22px}
+#screen{height:100%;border-radius:25px;background:linear-gradient(#182040,#3b2350);display:flex;flex-direction:column;padding:10px 12px;overflow:hidden}#pbar{display:flex;justify-content:space-between;font-size:15px;font-weight:600;padding:0 6px 6px}
+#chat{flex:1;overflow:hidden;display:flex;flex-direction:column;gap:5px;justify-content:flex-end}.who{font-size:14px;color:#aeb8d8;margin-top:6px}.msg{background:#2b3560;border-radius:14px 14px 14px 4px;padding:7px 11px 8px;font-size:18px;line-height:1.15;max-width:92%}.msg.me{align-self:flex-end;background:var(--sea);color:#04211f;border-radius:14px 14px 4px 14px}
+#reply{margin-top:8px;text-align:center;font-weight:600;font-size:18px;background:var(--sun);color:var(--ink);border-radius:12px;padding:7px}#views{text-align:center;font-size:14px;color:#aeb8d8;padding-top:6px;min-height:22px}
+#big{position:fixed;inset:0;display:grid;place-content:center;font:700 clamp(44px,8vw,110px) 'Barlow Condensed';text-transform:uppercase;color:var(--hot);background:rgb(11 13 24/.5);text-align:center;pointer-events:none}
+#menu{position:fixed;inset:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:40px;padding:5vh 7vw;background:linear-gradient(90deg,rgb(11 13 24/.35),rgb(11 13 24/.1) 40%,rgb(11 13 24/.82) 66%)}
+#play{justify-self:start;font:700 clamp(40px,6.4vw,84px)/1 Silkscreen;color:var(--ink);background:var(--sun);border:0;padding:.28em .5em .36em;cursor:pointer;box-shadow:0 0 60px #ffb02e66,8px 8px 0 var(--hot)}
+#play:hover,#play:focus-visible{background:var(--paper);outline:0;translate:4px 4px;box-shadow:0 0 60px #ffb02e66,4px 4px 0 var(--hot)}#play:active{translate:8px 8px;box-shadow:none}
+#keys h2{font:700 28px 'Barlow Condensed';color:var(--sea);margin-bottom:14px}#keys dl{display:grid;grid-template-columns:auto auto;gap:9px 20px;font-size:21px;align-items:center}#keys dt{white-space:nowrap}
+kbd{display:inline-block;min-width:32px;text-align:center;font:600 18px 'Barlow Condensed';background:var(--paper);color:var(--ink);padding:3px 9px 4px;margin-right:4px;border-radius:5px;box-shadow:0 3px 0 #a99b7b}
+@media(max-width:860px){#menu{grid-template-columns:minmax(0,1fr);align-content:center;justify-items:center;gap:26px;padding:20px;background:rgb(11 13 24/.72)}#play{justify-self:center;font-size:44px}#keys dl{font-size:17px;gap:6px 14px}kbd{font-size:15px;padding:2px 7px;min-width:26px}#keys h2{font-size:21px;margin-bottom:8px}}

@@ -1,29 +1,37 @@
-# Top-down free roam
+# Top-down island game
 
-A single-player browser sandbox made for the video **I Made GTA 6 in GTA 2**. This is an independent experiment with an original island, an unnamed player and a fixed, straight-down camera.
+A small open-world game seen straight from above, in pixel art, that runs in the browser. Play it at https://ashwin.top/top-down-retro/
 
-## Play
+It is an original, unofficial game. The island, art, sounds, jobs and code were made for this project, and it uses nothing from any other game.
 
-Download the repository ZIP and extract it. Open **Play.html** in a current desktop browser with WebGL 2 enabled. The standalone file includes the game and assets. Use Enter or click Play. If you prefer a server, run `python3 -m http.server 8000 --directory game` and visit http://localhost:8000.
+## What is different here
 
-| Input | Action |
+- **Darkness hides you.** Police see about 50 metres under a street lamp and about 12 in the dark. Turn off your headlights, or shoot out the lamps.
+- **You can cut the island's power.** A switch by the docks blacks out every lamp and neon sign for a while.
+- **People film you.** While someone is filming, the police know where you are. The clips also earn views, and views pay.
+
+## Controls
+
+| Key | Action |
 |---|---|
-| WASD | Move, steer, accelerate and reverse |
-| Shift | Sprint |
-| F or E | Enter or leave a nearby vehicle or boat |
-| Space / H | Handbrake / horn |
-| Mouse / left click / right click | Look / attack / aim |
-| Hold Tab, point and release | Select a weapon in slow motion |
-| 1–8 / R | Equip directly / reload |
-| M / Esc | Island map / pause |
-| T | Advance the clock four hours |
+| WASD, Shift | Walk or drive, sprint |
+| Mouse | Aim, click to hit or shoot |
+| Tab (hold) | Weapon wheel |
+| E | Take or leave a car or boat, use things |
+| T, Y | Open the phone, accept a job |
+| M | Map |
+| L | Headlights |
+| Space, H | Handbrake or dive roll, horn |
+| N, P | Sound, pause |
 
-The red car is parked next to the starting sidewalk. The long pier is on the north shore. Look for turquoise dots at the southern marinas to find boats. Break the line of sight to lose a pursuit. Health and wanted level reset after arrest or hospital recovery.
+## Run it
 
-## Source
+```
+npm install
+npm run dev
+npm run build
+```
 
-The browser loads `game/index.html`. Run `python3 tools/package.py` from the repository root after changes to rebuild the standalone file and ZIP. Python is only needed for rebuilding or serving the project.
+The build is one file, `dist/index.html`. The scripts in `test/` play the game by themselves in a headless browser: start `npx vite --port 5199`, then run `node test/deep.cjs`.
 
-The supplied street layout and its original generator are in `island-map-code`. To rebake the game terrain from the supplied JSON, install Pillow, NumPy and Shapely 2, then run `python3 tools/map.py`. This writes the collision and navigation data, island preview and terrain textures.
-
-Three.js r170 is bundled under its MIT license in `game/LICENSE-three`. Music was generated for this project with Sound. The game has no login, online multiplayer, missions or save system.
+Drawn with [three.js](https://threejs.org) (MIT). Fonts are Barlow Condensed and Silkscreen (Open Font License).
